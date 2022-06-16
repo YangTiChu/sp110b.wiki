@@ -69,6 +69,8 @@ s:step
 
 ![1](https://github.com/YangTiChu/sp110b/blob/master/1.png)
 
+![指令格式](https://github.com/YangTiChu/sp110b/blob/master/%E6%8C%87%E4%BB%A4%E6%A0%BC%E5%BC%8F.png)
+
 # 第三週
 
 # 第四週
