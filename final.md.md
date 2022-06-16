@@ -1,8 +1,9 @@
 # 第一週
 
 ## 執行
+```
 gcc 名稱.c -o 名稱
-
+```
 ## 編譯連結
 gcc main.c sum.c -o run 
 ./run 執行連結 (sum)
