@@ -80,8 +80,8 @@ someFunction {
 ```
 ---
 
-[參考1](https://github.com/dreamapplehappy/js-trailing-closure-toy-compiler)
+[來源1](https://github.com/dreamapplehappy/js-trailing-closure-toy-compiler)
 
-[參考2](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)
+[來源2](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)
 
-[參考3](https://itisjoe.gitbooks.io/swiftgo/content/ch1/closures.html#trailing_closure)
+[來源3](https://itisjoe.gitbooks.io/swiftgo/content/ch1/closures.html#trailing_closure)
