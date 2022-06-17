@@ -1,4 +1,4 @@
-# 第一週
+# 筆記
 
 ## 執行
 ```
@@ -67,7 +67,7 @@ s:step
 
 [來源](https://youtu.be/uscqVUP-9uM)
 
-# 第二週
+---
 
 ## CPE0
 
@@ -109,7 +109,7 @@ CPU0 = ALU + 暫存器 + 控制單元
 
 [來源](https://www.slideshare.net/ccckmit/2-73472886)
 
-# 第三、四週
+---
 
 ## 高階語言
 
@@ -155,41 +155,83 @@ CPU0 = ALU + 暫存器 + 控制單元
 
 ![圖](https://github.com/YangTiChu/sp110b/blob/master/6%E5%A4%A7%E6%AE%B5%E5%9C%96.png)
 
----
-
 [來源](https://www.slideshare.net/ccckmit/7-73472909)
 
 [來源](https://www.slideshare.net/ccckmit/8-73472916)
 
-# 第五週
+---
 
 ## C6
 
-# 第六週
+## x86
 
-# 第七週
+## 作業系統
 
-# 第八週(放假)
+### 五大功能模組
 
-# 第九週
+* 行程管理
 
-# 第十週
+* 記憶體管理
 
-# 第十一週
+* 輸出入系統
 
-# 第十二週
+* 檔案系統
 
-# 第十三週
+* 使用者介面
 
-# 第十四週
+### 程式、執行檔、行程
 
-# 第十五週
+* 程式
 
-# 第十六週
+&emsp;撰寫者用編輯器所寫的文字型檔案
 
-# 第十七週
+* 執行檔
 
-# 第十八週
+&emsp;用組譯器或編譯器將程式轉換成可執行檔
+
+* 行程
+
+&emsp;作業系統可將執行檔載入到記憶體後開始執行，這個「執行中的程式」就稱為行程
+
+### 多工
+
+具備多工能力的作業系統
+
+例:MS.Windows、UNIX/Linux、Mac OSX
+
+不具備多工能力的作業系統
+
+例:MS.DOS
+
+![單工多工比較](https://github.com/YangTiChu/sp110b/blob/master/%E5%96%AE%E5%B7%A5%E5%A4%9A%E5%B7%A5.png)
+
+### 排程
+
+* 基本排程方法
+
+&emsp;先做排程 FCFS
+
+&emsp;最短工作優先排程 SJF
+
+&emsp;最短剩餘優先排程 SRF
+
+&emsp;優先權排程 PS
+
+&emsp;循環分時排程 RR
+
+* 綜合性的排程
+
+&emsp;多層佇列排程
+
+&emsp;多層反饋佇列排程
+
+### 執行緒
+
+[行程VS執行緒](https://github.com/YangTiChu/sp110b/blob/master/%E8%A1%8C%E7%A8%8B%E5%9F%B7%E8%A1%8C%E7%B7%92.png)
+
+[來源](https://speakerdeck.com/ccckmit/xi-tong-cheng-shi-di-10-zhang-zuo-ye-xi-tong?slide=2)
+
+## 函式語言程式設計
 
 
 
