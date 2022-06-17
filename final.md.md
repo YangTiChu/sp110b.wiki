@@ -161,9 +161,13 @@ CPU0 = ALU + 暫存器 + 控制單元
 
 ---
 
-## C6
-
 ## x86
+
+[wiki](https://zh.m.wikipedia.org/zh-tw/X86)
+
+[課堂記錄檔](https://www.facebook.com/814251892/videos/633620877726555/)
+
+---
 
 ## 作業系統
 
@@ -227,11 +231,13 @@ CPU0 = ALU + 暫存器 + 控制單元
 
 ### 執行緒
 
-[行程VS執行緒](https://github.com/YangTiChu/sp110b/blob/master/%E8%A1%8C%E7%A8%8B%E5%9F%B7%E8%A1%8C%E7%B7%92.png)
+![行程VS執行緒](https://github.com/YangTiChu/sp110b/blob/master/%E8%A1%8C%E7%A8%8B%E5%9F%B7%E8%A1%8C%E7%B7%92.png)
 
 [來源](https://speakerdeck.com/ccckmit/xi-tong-cheng-shi-di-10-zhang-zuo-ye-xi-tong?slide=2)
 
-## 函式語言程式設計
+
+
+
 
 
 
